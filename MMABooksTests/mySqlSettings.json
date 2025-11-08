@@ -1,0 +1,5 @@
+{
+  "ConnectionStrings": {
+    "mySql": "Server=localhost;Uid=root;Pwd=0909;Database=mmabooks;Port=3306;SslMode=None;AllowPublicKeyRetrieval=True"
+  }
+}
